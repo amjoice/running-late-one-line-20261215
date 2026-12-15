@@ -32,6 +32,12 @@ stands alone, lands on first read, 1-200 characters.
 - Roomba, mime, performer, umbrella, dentist, elevator (9-14):
   solid, each a notch more familiar or less quotable than the top four.
 
-Leaders after sparring: wedding, grandfather, goose, toddler.
-Next version rewrites the entry around the strongest leader and
-tightens its wording rather than appending to this draft.
+Verdict after sparring the leaders head to head: the wedding line
+wins. It beats the goose on vividness (a blocked street, 400 photos,
+a marriage you now emotionally belong to), beats the grandfather on
+escalation (two punch beats instead of one), and beats the toddler
+on tightness at the same level of scene-painting. Final wording
+tightens "now in 400 photos" to "in 400 of their photos" so the
+ownership of the photos lands without an extra clause:
+
+Sorry I'm late — a wedding party blocked the street, so I'm in 400 of their photos and emotionally part of the marriage.
